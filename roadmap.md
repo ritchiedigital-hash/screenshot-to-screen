@@ -11,6 +11,9 @@
 - [x] Verify every image on all five pages and the production client output.
 - [x] Commit the repair for the Cloudflare GitHub deployment.
 
+## Facebook link
+- [x] Point every Facebook button at the client's current page; verify it opens in a new tab on desktop and mobile.
+
 ## External setup
 - [ ] Production email delivery — waiting for verified sender/domain setup.
 - [ ] Custom domain DNS — awaiting the owner's Cloudflare record changes.

@@ -10,7 +10,7 @@ export const BUSINESS = {
   area: "Maclean & surrounding areas",
   supportingStatement: "We deliver exceptional cleaning services with care, quality, and attention to detail.",
   additionalStatement: "We create happy, clean spaces for all our clientele to enjoy.",
-  facebook: "https://www.facebook.com/p/Cleaning-Angels-61589612488675/",
+  facebook: "https://www.facebook.com/share/1FPsRNGjAA/",
 } as const;
 
 export const LOGO_URL = "/images/cleaning-angels-logo.jpg";
